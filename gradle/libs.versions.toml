@@ -6,7 +6,7 @@ gson= "2.15.0"
 changelog = "2.5.0"
 intellijPlatform = "2.19.0"
 kotlin = "2.4.20"
-ktlint = "14.2.0"
+ktlint = "15.0.1"
 
 [libraries]
 gson = { group = "com.google.code.gson", name = "gson", version.ref = "gson" }
